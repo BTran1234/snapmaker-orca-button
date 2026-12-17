@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Open in Snapmaker Orca",
+  "version": "1.0.0",
+  "description": "Send models from Printables, Thingiverse and MakerWorld straight to Snapmaker Orca.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.thingiverse.com/*",
+    "https://cdn.thingiverse.com/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Open in Snapmaker Orca" },
+  "content_scripts": [
+    {
+      "matches": ["https://*.printables.com/*", "https://*.thingiverse.com/*", "https://*.makerworld.com/*"],
+      "js": ["hook.js"],
+      "world": "MAIN",
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": ["https://*.printables.com/*", "https://*.thingiverse.com/*", "https://*.makerworld.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

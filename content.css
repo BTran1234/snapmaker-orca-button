@@ -1,0 +1,24 @@
+.smorca-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  margin: 0 0 0 8px; padding: 5px 12px; border: 0; border-radius: 6px;
+  background: #009688; color: #fff; font: 600 13px/1.4 system-ui, sans-serif;
+  white-space: nowrap; cursor: pointer;
+}
+.smorca-btn:hover { background: #00796b; }
+.smorca-btn:focus-visible { outline: 2px solid #fff; box-shadow: 0 0 0 4px #009688; }
+.smorca-btn:disabled { opacity: .7; cursor: progress; }
+.smorca-btn.smorca-large { margin: 8px 0; padding: 11px 18px; font-size: 15px; }
+.smorca-menu {
+  position: absolute; z-index: 2147483647; width: 330px; max-height: 320px; overflow: auto;
+  padding: 6px; border-radius: 8px; background: #fff; box-shadow: 0 6px 24px rgba(0,0,0,.35);
+}
+.smorca-menu button {
+  display: block; width: 100%; padding: 8px 10px; border: 0; border-radius: 5px; background: none;
+  color: #222; font: 14px/1.35 system-ui, sans-serif; text-align: left; overflow-wrap: anywhere; cursor: pointer;
+}
+.smorca-menu button:hover, .smorca-menu button:focus { background: #e0f2f1; }
+.smorca-toast {
+  position: fixed; right: 20px; bottom: 20px; z-index: 2147483647; max-width: 360px;
+  padding: 12px 16px; border-radius: 8px; background: #263238; color: #fff;
+  font: 14px/1.4 system-ui, sans-serif; box-shadow: 0 4px 16px rgba(0,0,0,.35);
+}
